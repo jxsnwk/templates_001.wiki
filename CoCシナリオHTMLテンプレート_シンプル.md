@@ -1,11 +1,11 @@
-# CoCシナリオHTMLテンプレート_シンプル
 配布元  
 https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
-
-## 既存のHTMLシナリオに機能パーツを追加する
-### 文字カウント
+　  
+　  
+# 既存のHTMLシナリオに機能パーツを追加する
+## 文字カウント
 0.　必要ファイルは「parts.css」「parts.js」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
@@ -40,7 +40,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 　  
-### コピペ時ふりがなON/OFF
+## コピペ時ふりがなON/OFF
 0.　必要ファイルは「parts.css」「parts.js」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
@@ -74,7 +74,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 　  
-### ライセンス表示
+## ライセンス表示
 0.　必要ファイルは「parts.css」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
