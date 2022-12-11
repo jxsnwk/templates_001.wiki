@@ -1,3 +1,4 @@
+CoCシナリオHTMLテンプレート_シンプル
 配布元  
 https://jxsn-wk.booth.pm/items/4385648
 　  
