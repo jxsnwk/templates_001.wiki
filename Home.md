@@ -13,7 +13,7 @@ https://jxsn-wk.booth.pm/items/4385648
 1.　HTMLファイルのhead要素内で「parts.css」「parts.js」ファイルを読み込む。  
 ```
 <link rel="stylesheet" href="parts.css">
-<script src="./assets/js/parts.js"></script>
+<script src="parts.js"></script>
 ```
 ※上記hrefはHTMLファイルと同階層に置いた場合のファイルパス。適宜書き換え。  
 　  
@@ -48,7 +48,7 @@ https://jxsn-wk.booth.pm/items/4385648
 1.　HTMLファイルのhead要素内で「parts.css」「parts.js」ファイルを読み込む。  
 ```
 <link rel="stylesheet" href="parts.css">
-<script src="./assets/js/parts.js"></script>
+<script src="parts.js"></script>
 ```
 ※上記hrefはHTMLファイルと同階層に置いた場合のファイルパス。適宜書き換え。  
 　  
