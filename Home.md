@@ -93,3 +93,35 @@ https://jxsn-wk.booth.pm/items/4385648
 <div class="licence"></div>
 <!-- ライセンス表示パーツ：ここまで -->
 ```
+　  
+　  
+　  
+　  
+## 単語置換
+0.　必要ファイルは「parts.css」「parts.js」。  
+シナリオHTMLファイルを含むフォルダに配置する。※CSSは省略しても挙動に影響がない。  
+　  
+　  
+1.　HTMLファイルのhead要素内で「parts.css」「parts.js」ファイルを読み込む。  
+```
+<link rel="stylesheet" href="parts.css">
+<script src="parts.js"></script>
+```
+※上記hrefはHTMLファイルと同階層に置いた場合のファイルパス。適宜書き換え。  
+　  
+　  　  
+2.　HTMLファイルのbody要素内で任意の場所に以下を記述する。
+```
+<!-- 単語置換パーツ：ここから -->
+<form name="change">
+単語1<input name="name0" type="text" value="" placeholder="{PC苗字}"><br> 
+単語2<input name="name1" type="text" value="" placeholder="{PC名前}"><br> 
+<br> 
+単語3<input name="name2" type="text" value="" placeholder="{NPC苗字}"><br> 
+単語4<input name="name3" type="text" value="" placeholder="{NPC名前}"><br> 
+<br>
+<input type="button" value="置換" onclick="changeWord()"> 
+<input type="button" value="リセット" onclick="pageReload()">
+</form>
+<!-- 単語置換パーツ：ここまで -->
+```
