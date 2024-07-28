@@ -134,6 +134,7 @@ https://jxsn-wk.booth.pm/items/4385648
 ### 「ふりがなON」時の、ふりがな前後「()」
 0.　「parts.js」の31行目付近
 　  
+　  
 1.　括弧を外す場合「const kakkoFlg = false;」
 ```
 # 変更前
@@ -142,7 +143,7 @@ function rubyOn(){
 	var kakkoBefore = "("; // 前括弧
 	var kakkoAfter  = ")"; // 後括弧
 ```
-　  
+▽　  
 ```
 # 変更後
 function rubyOn(){
@@ -161,7 +162,7 @@ function rubyOn(){
 	var kakkoBefore = "("; // 前括弧
 	var kakkoAfter  = ")"; // 後括弧
 ```
-　  
+▽　  
 ```
 # 変更後
 function rubyOn(){
