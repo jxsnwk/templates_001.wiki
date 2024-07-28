@@ -137,7 +137,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 1.　括弧を外す場合「const kakkoFlg = false;」
 ```
-# 変更前
+// 変更前
 function rubyOn(){
 	const kakkoFlg = true; // 括弧を外したい場合「false」に
 	var kakkoBefore = "("; // 前括弧
@@ -145,7 +145,7 @@ function rubyOn(){
 ```
 　▽　  
 ```
-# 変更後
+// 変更後
 function rubyOn(){
 	const kakkoFlg = false; // 括弧を外したい場合「false」に
 	var kakkoBefore = "("; // 前括弧
@@ -156,7 +156,7 @@ function rubyOn(){
 2.　括弧の種類を変える場合「var kakkoBefore = "(";」「var kakkoAfter  = ")";」の括弧部分を書き換え
 変更例）ふりがな前後の括弧を「【】」にする
 ```
-# 変更前
+// 変更前
 function rubyOn(){
 	const kakkoFlg = true; // 括弧を外したい場合「false」に
 	var kakkoBefore = "("; // 前括弧
@@ -164,7 +164,7 @@ function rubyOn(){
 ```
 　▽　  
 ```
-# 変更後
+// 変更後
 function rubyOn(){
 	const kakkoFlg = true; // 括弧を外したい場合「false」に
 	var kakkoBefore = "【"; // 前括弧
