@@ -154,6 +154,7 @@ function rubyOn(){
 　  
 　  
 2.　括弧の種類を変える場合「const kakkoBefore = "(";」「const kakkoAfter  = ")";」の括弧部分を書き換え　  
+　  
 変更例）ふりがな前後の括弧を「【】」にする
 ```
 // 変更前
