@@ -6,7 +6,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 # 既存のHTMLシナリオに機能パーツを追加する
-## 文字カウント
+## (1)文字カウント
 0.　必要ファイルは「parts.css」「parts.js」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
@@ -41,7 +41,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 　  
-## コピペ時ふりがなON/OFF
+## (2)コピペ時ふりがなON/OFF
 0.　必要ファイルは「parts.css」「parts.js」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
@@ -75,7 +75,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 　  
-## ライセンス表示
+## (3)ライセンス表示
 0.　必要ファイルは「parts.css」。  
 シナリオHTMLファイルを含むフォルダに配置する。  
 　  
@@ -97,7 +97,7 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 　  
-## 単語置換
+## (4)単語置換
 0.　必要ファイルは「parts.css」「parts.js」。  
 シナリオHTMLファイルを含むフォルダに配置する。※CSSは省略しても挙動に影響がない。  
 　  
@@ -124,4 +124,19 @@ https://jxsn-wk.booth.pm/items/4385648
 <input type="button" value="リセット" onclick="pageReload()">
 </form>
 <!-- 単語置換パーツ：ここまで -->
+```
+
+
+
+
+# 機能パーツのカスタマイズ
+## コピペ時ふりがなON/OFF
+### 「ふりがなON」時の、ふりがな前後「()」
+
+0.　「parts.js」の31行目付近
+```
+function rubyOn(){
+	const kakkoFlg = true; // 括弧を外したい場合「false」に
+	var kakkoBefore = "("; // 前括弧
+	var kakkoAfter  = ")"; // 後括弧
 ```
