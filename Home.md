@@ -132,7 +132,7 @@ https://jxsn-wk.booth.pm/items/4385648
 # 機能パーツのカスタマイズ
 ## (2)コピペ時ふりがなON/OFF
 ### 「ふりがなON」時の、ふりがな前後「()」
-0.　「parts.js」の31行目付近
+0.　「parts.js」の31行目付近　  
 　  
 　  
 1.　括弧を外す場合「const kakkoFlg = false;」
