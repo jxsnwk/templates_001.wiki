@@ -166,7 +166,7 @@ function rubyOn(){
 ```
 # 変更後
 function rubyOn(){
-	const kakkoFlg = false; // 括弧を外したい場合「false」に
+	const kakkoFlg = true; // 括弧を外したい場合「false」に
 	var kakkoBefore = "【"; // 前括弧
 	var kakkoAfter  = "】"; // 後括弧
 ```
