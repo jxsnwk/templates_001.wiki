@@ -143,7 +143,7 @@ function rubyOn(){
 	var kakkoBefore = "("; // 前括弧
 	var kakkoAfter  = ")"; // 後括弧
 ```
-▽　  
+　▽　  
 ```
 # 変更後
 function rubyOn(){
@@ -162,7 +162,7 @@ function rubyOn(){
 	var kakkoBefore = "("; // 前括弧
 	var kakkoAfter  = ")"; // 後括弧
 ```
-▽　  
+　▽　  
 ```
 # 変更後
 function rubyOn(){
