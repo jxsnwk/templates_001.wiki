@@ -130,10 +130,11 @@ https://jxsn-wk.booth.pm/items/4385648
 　  
 　  
 # 機能パーツのカスタマイズ
-## コピペ時ふりがなON/OFF
+## (2)コピペ時ふりがなON/OFF
 ### 「ふりがなON」時の、ふりがな前後「()」
 
 0.　「parts.js」の31行目付近
+- 括弧を外す場合``const kakkoFlg = true;``　→　``const kakkoFlg = false;``
 ```
 function rubyOn(){
 	const kakkoFlg = true; // 括弧を外したい場合「false」に
